@@ -1,0 +1,99 @@
+/**
+Palette: https://scrimba.com/links/hometown-palette
+RED: #E63946
+LIGHT: #F1FAEE
+AQUA: #A8DADC
+LIGHT BLUE: #457B9D
+DARK BLUE: #1D3557
+
+*/
+
+body {
+    margin: 0;
+    text-align: center;
+    font-family: "Urbanist", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+}
+
+
+.hero{
+    aspect-ratio: 16/9;
+    background-image: url("https://www.cm-viana-castelo.pt/thumbs/cmvianadocastelo/uploads/writer_file/image/1333/dji_0529_1_2500_2500.jpg");
+    background-size: cover;
+    background-position: center;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+#title{
+    color: white;
+    background: #1D3557;
+    border-radius: 6px;
+    padding: 5px 10px;
+    margin-bottom: 10px;
+}
+
+#subtitle{
+    color: white;
+    background: #457B9D;
+    border-radius: 6px;
+    padding: 3px 6px;
+    font-size: medium;  
+}
+
+.activities{
+    margin-top: -30px;
+    aspect-ratio: 16/9;
+    background: #A8DADC;
+}
+
+#top-activities{
+    padding: 50px 0 20px 0;
+    font-size: x-large;
+}
+
+.activities-img{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around; 
+    align-items: center;
+}
+
+.activities-border{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.actitivies-title{
+    font-size: medium;
+}
+
+.actitivies-description{
+    font-size: small;
+}
+
+
+.guide-img{
+    width: 200px;
+    height: 200px;
+}
+
+.card{
+    width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    display: column;
+    justify-content: center;
+    align-items: space-between;
+    background: #90e0ef;
+    color: #03045e;
+    border-bottom: 6px solid #80ffdb;
+    border-radius: 6px;
+}
